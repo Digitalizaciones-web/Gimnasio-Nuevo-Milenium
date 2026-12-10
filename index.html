@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gimnasio Nuevo Milenium · Avilés</title>
+  <meta name="description" content="Gimnasio Nuevo Milenium en Av. de Cervantes, 6, 8, Avilés (Asturias). Clases dirigidas de yoga, pilates, spinning y zumba, sala de musculación y cardio, y entrenamiento personalizado.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-bar">
+    <a class="brand" href="#inicio" aria-label="Gimnasio Nuevo Milenium - Ir al inicio">
+      <span class="brand-logo-slot">
+        <img src="img/logo.png" alt="Logo Gimnasio Nuevo Milenium">
+      </span>
+    </a>
+
+    <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
+      <a href="#filosofia">El centro</a>
+      <a href="#servicios">Actividades</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#espacios">Instalaciones</a>
+      <a href="#galeria">Galería</a>
+      <a href="#ubicacion">Contacto</a>
+    </nav>
+
+    <div class="header-controls">
+      <button id="theme-toggle" class="ctrl-btn" type="button" aria-label="Cambiar modo claro u oscuro" title="Cambiar tema">◐</button>
+      <button id="burger-btn" class="ctrl-btn burger-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO DIVIDIDO (TEXTO IZQUIERDA + MARCO GIF DERECHA) -->
+  <section class="hero-split">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="location-pill">
+          <span class="pulse-dot"></span>
+          Av. de Cervantes, 6, 8 · Avilés
+        </div>
+        <h1>Entrena a tu ritmo en Nuevo Milenium, mejora tu <span>salud y bienestar</span>.</h1>
+        <p class="hero-lead">
+          Un centro deportivo en Avilés adaptado a todas las edades y niveles de condición física. Combina sala de musculación y cardio, clases dirigidas en grupo y entrenamiento personalizado con asesoramiento cercano.
+        </p>
+
+        <div class="hero-cta-group">
+          <a class="btn-solid" href="#horarios">Consultar horarios</a>
+          <a class="btn-outline" href="tel:+34985512346">Llamar · 985 51 23 46</a>
+        </div>
+
+        <div class="hero-highlights">
+          <div>
+            <strong>Todas las edades</strong>
+            <span>Adaptado a cada nivel</span>
+          </div>
+          <div>
+            <strong>Clases grupales</strong>
+            <span>Yoga, Pilates, Spinning y Zumba</span>
+          </div>
+          <div>
+            <strong>Asesoría en sala</strong>
+            <span>Entrenamiento seguro</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- HUECO PARA EL GIF PRINCIPAL -->
+      <div class="hero-media-card">
+        <div class="gif-placeholder">
+          <!-- Sustituye img/gimnasio.gif por tu GIF cuando lo tengas -->
+          <img src="img/gimnasio.gif" alt="Ambiente de entrenamiento en Gimnasio Nuevo Milenium">
+        </div>
+        <div class="media-caption">
+          <span>Avilés · Asturias</span>
+          <strong>Lunes a Viernes · Mañana y Tarde</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EL CENTRO / FILOSOFÍA -->
+  <section id="filosofia" class="block">
+    <div class="container reveal">
+      <div class="two-col-intro">
+        <div>
+          <span class="kicker">Sobre Nuevo Milenium</span>
+          <h2>Un gimnasio pensado para que disfrutes cuidándote.</h2>
+        </div>
+        <p class="intro-desc">
+          En <strong>Gimnasio Nuevo Milenium</strong> creemos que hacer ejercicio debe adaptarse a ti, y no al revés. Por eso ofrecemos una experiencia completa tanto si buscas iniciarte desde cero como si quieres tonificar, perder peso o ganar resistencia.
+        </p>
+      </div>
+
+      <div class="pillars-row">
+        <article class="feature-box">
+          <span class="step-num">01</span>
+          <h3>Para cualquier nivel y edad</h3>
+          <p>Nuestras actividades y rutinas se ajustan a tu punto de partida para que progreses con confianza desde el primer día.</p>
+        </article>
+
+        <article class="feature-box">
+          <span class="step-num">02</span>
+          <h3>Comunidad y motivación</h3>
+          <p>Las clases grupales crean un ambiente cercano donde entrenar acompañado te ayuda a mantener la constancia semanal.</p>
+        </article>
+
+        <article class="feature-box">
+          <span class="step-num">03</span>
+          <h3>Asesoramiento en sala</h3>
+          <p>Nuestro personal está disponible para orientarte en el uso correcto de las máquinas y cuidar tu técnica.</p>
+        </article>
+
+        <article class="feature-box">
+          <span class="step-num">04</span>
+          <h3>Salud y bienestar integral</h3>
+          <p>Complementamos el entrenamiento físico con orientación sobre hábitos saludables, descanso y estilo de vida activo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVIDADES Y SERVICIOS (ACORDEÓN INTERACTIVO) -->
+  <section id="servicios" class="block block-tinted">
+    <div class="container reveal">
+      <div class="section-header">
+        <span class="kicker">Qué ofrecemos</span>
+        <h2>Actividades, clases dirigidas y entrenamiento</h2>
+        <p>Haz clic en cada servicio para desplegar cómo trabajamos cada disciplina en Gimnasio Nuevo Milenium.</p>
+      </div>
+
+      <div class="accordion-list" id="services-accordion">
+        <div class="acc-item is-open">
+          <button class="acc-trigger" type="button" aria-expanded="true">
+            <div class="acc-title">
+              <span class="acc-tag">Clases dirigidas</span>
+              <h3>Yoga y Pilates</h3>
+            </div>
+            <span class="acc-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-content">
+            <p>Sesiones impartidas por instructores capacitados que promueven la flexibilidad, el control postural, el fortalecimiento del core y la relajación. Se adaptan tanto a principiantes como a usuarios con experiencia previa.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-trigger" type="button" aria-expanded="false">
+            <div class="acc-title">
+              <span class="acc-tag">Cardio intenso</span>
+              <h3>Spinning</h3>
+            </div>
+            <span class="acc-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-content">
+            <p>Entrenamiento cardiovascular efectivo sobre bicicleta estática en grupo. Ideal para mejorar la resistencia aeróbica, liberar tensiones y entrenar con el impulso del grupo y el monitor.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-trigger" type="button" aria-expanded="false">
+            <div class="acc-title">
+              <span class="acc-tag">Ritmo y energía</span>
+              <h3>Zumba</h3>
+            </div>
+            <span class="acc-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-content">
+            <p>Clases grupales dinámicas y divertidas que combinan música y movimiento cardiovascular. Fomentan la participación de personas de todas las edades en un ambiente activo y cercano.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-trigger" type="button" aria-expanded="false">
+            <div class="acc-title">
+              <span class="acc-tag">Sala libre y guiada</span>
+              <h3>Musculación y Zona Cardio</h3>
+            </div>
+            <span class="acc-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-content">
+            <p>Equipamiento completo con cintas de correr, bicicletas elípticas, pesas libres y máquinas de musculación para que diseñes tu rutina enfocada en perder peso, tonificar o aumentar tu fuerza, con asesoría disponible en sala.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-trigger" type="button" aria-expanded="false">
+            <div class="acc-title">
+              <span class="acc-tag">Seguimiento 1 a 1</span>
+              <h3>Entrenamiento Personalizado</h3>
+            </div>
+            <span class="acc-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-content">
+            <p>Entrenadores profesionales evalúan tus necesidades y metas para diseñar un programa adaptado a tus capacidades. Perfecto para empezar con buen pie, superar estancamientos y recibir pautas sobre nutrición y hábitos saludables.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORARIOS (TABLA CLARA + ESTADO HOY) -->
+  <section id="horarios" class="block">
+    <div class="container reveal">
+      <div class="schedule-layout">
+        <div class="schedule-info">
+          <span class="kicker">Apertura del centro</span>
+          <h2>Horario Gimnasio Nuevo Milenium</h2>
+          <p>Abrimos de lunes a viernes en franja de tarde los lunes y en turno partido de mañana y tarde de martes a viernes.</p>
+          <div id="today-status" class="status-card" aria-live="polite"></div>
+        </div>
+
+        <div class="schedule-table-wrap">
+          <table class="schedule-table" aria-label="Horario semanal de Gimnasio Nuevo Milenium">
+            <thead>
+              <tr>
+                <th>Día</th>
+                <th>Horario</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-weekday="1">
+                <td>Lunes</td>
+                <td>De 17:00 a 22:00</td>
+              </tr>
+              <tr data-weekday="2">
+                <td>Martes</td>
+                <td>De 9:00 a 13:00 · De 17:00 a 22:00</td>
+              </tr>
+              <tr data-weekday="3">
+                <td>Miércoles</td>
+                <td>De 9:00 a 13:00 · De 17:00 a 22:00</td>
+              </tr>
+              <tr data-weekday="4">
+                <td>Jueves</td>
+                <td>De 9:00 a 13:00 · De 17:00 a 22:00</td>
+              </tr>
+              <tr data-weekday="5">
+                <td>Viernes</td>
+                <td>De 9:00 a 13:00 · De 17:00 a 22:00</td>
+              </tr>
+              <tr data-weekday="6" class="is-closed-row">
+                <td>Sábado</td>
+                <td>Cerrado</td>
+              </tr>
+              <tr data-weekday="0" class="is-closed-row">
+                <td>Domingo</td>
+                <td>Cerrado</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTALACIONES Y ZONAS -->
+  <section id="espacios" class="block block-tinted">
+    <div class="container reveal">
+      <div class="section-header">
+        <span class="kicker">Equipamiento</span>
+        <h2>Espacios diseñados para cada objetivo</h2>
+      </div>
+
+      <div class="spaces-grid">
+        <div class="space-card">
+          <span class="space-badge">Cardiovascular</span>
+          <h3>Cintas y Elípticas</h3>
+          <p>Zona dedicada al trabajo aeróbico para calentar, mejorar tu capacidad pulmonar y cuidar tu salud cardiovascular.</p>
+        </div>
+        <div class="space-card">
+          <span class="space-badge">Fuerza</span>
+          <h3>Peso Libre y Máquinas</h3>
+          <p>Amplia selección de máquinas de musculación y peso libre organizadas para trabajar cada grupo muscular con comodidad.</p>
+        </div>
+        <div class="space-card">
+          <span class="space-badge">Colectivas</span>
+          <h3>Sala de Clases Dirigidas</h3>
+          <p>Espacio preparado para actividades en grupo donde la energía compartida te ayuda a dar lo mejor en cada sesión.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA BENTO (HUECOS VACÍOS PARA TUS FOTOS) -->
+  <section id="galeria" class="block">
+    <div class="container reveal">
+      <div class="gallery-head">
+        <div>
+          <span class="kicker">Instalaciones</span>
+          <h2>Galería de imágenes</h2>
+        </div>
+        <p>Pulsa sobre cualquier fotografía para verla a pantalla completa.</p>
+      </div>
+
+      <div class="bento-gallery">
+        <!-- Sustituye los src="img/..." por tus fotos reales -->
+        <figure class="bento-slot b-main" data-photo>
+          <img src="img/sala-principal.jpg" alt="Sala principal de Gimnasio Nuevo Milenium">
+        </figure>
+        <figure class="bento-slot b-tall" data-photo>
+          <img src="img/zona-musculacion.jpg" alt="Zona de musculación y peso libre">
+        </figure>
+        <figure class="bento-slot" data-photo>
+          <img src="img/zona-cardio.jpg" alt="Cintas de correr y bicicletas elípticas">
+        </figure>
+        <figure class="bento-slot" data-photo>
+          <img src="img/sala-clases.jpg" alt="Sala de clases dirigidas">
+        </figure>
+      </div>
+
+      <div id="more-photos" class="bento-extra">
+        <figure class="bento-slot" data-photo>
+          <img src="img/spinning.jpg" alt="Bicicletas de spinning">
+        </figure>
+        <figure class="bento-slot" data-photo>
+          <img src="img/peso-libre.jpg" alt="Zona de mancuernas y pesas libres">
+        </figure>
+        <figure class="bento-slot" data-photo>
+          <img src="img/equipamiento.jpg" alt="Equipamiento del gimnasio">
+        </figure>
+      </div>
+
+      <div class="gallery-footer">
+        <button id="more-photos-btn" class="btn-outline" type="button" aria-expanded="false" aria-controls="more-photos">
+          Mostrar más fotografías
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO Y UBICACIÓN -->
+  <section id="ubicacion" class="block block-tinted">
+    <div class="container reveal">
+      <div class="contact-grid">
+        <div class="contact-details">
+          <span class="kicker">Dónde estamos</span>
+          <h2>Ven a conocernos en Avilés</h2>
+          <p class="contact-intro">Estamos en pleno centro de Avilés. Puedes llamarnos, escribirnos por correo o pasarte por el gimnasio en nuestro horario de apertura para informarte sin compromiso.</p>
+
+          <ul class="contact-list">
+            <li>
+              <span>Dirección</span>
+              <a href="https://maps.google.com/?q=Av.+de+Cervantes,+6,+8,+33402+Avil%C3%A9s,+Asturias" target="_blank" rel="noopener">
+                Av. de Cervantes, 6, 8 · 33402 Avilés, Asturias
+              </a>
+            </li>
+            <li>
+              <span>Teléfono</span>
+              <a href="tel:+34985512346">985 51 23 46</a>
+            </li>
+            <li>
+              <span>Correo electrónico</span>
+              <a href="mailto:gimnasionuevomilenium@hotmail.com">gimnasionuevomilenium@hotmail.com</a>
+            </li>
+            <li>
+              <span>Población y Provincia</span>
+              <strong>Avilés · Asturias (33402)</strong>
+            </li>
+          </ul>
+
+          <div class="social-links">
+            <a class="btn-solid" href="https://www.instagram.com/milenium.gym?evlk=MTM1NTFlYno2OTJ3NQ==" target="_blank" rel="noopener">Instagram</a>
+            <a class="btn-outline" href="https://www.facebook.com/gimnasionuevomileniumaviles/" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+
+        <!-- HUECO PARA FOTO DE FACHADA / ENTRADA -->
+        <figure class="facade-slot" data-photo>
+          <img src="img/fachada-milenium.jpg" alt="Fachada de Gimnasio Nuevo Milenium en Av. de Cervantes, Avilés">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-bar">
+    <span>© 2026 Gimnasio Nuevo Milenium · Av. de Cervantes, 6, 8, 33402 Avilés</span>
+    <div class="legal-links">
+      <button type="button" data-legal="aviso">Aviso legal</button>
+      <span>·</span>
+      <button type="button" data-legal="privacidad">Política de privacidad</button>
+    </div>
+  </div>
+</footer>
+
+<!-- BANNER DE COOKIES -->
+<div id="cookie-bar" class="cookie-bar" role="region" aria-label="Aviso de cookies" hidden>
+  <div class="container cookie-flex">
+    <p>
+      Utilizamos almacenamiento local básico del navegador para recordar tus preferencias de visualización. Si continúas navegando o pulsas aceptar, consientes su uso. Consulta nuestra
+      <button type="button" data-legal="privacidad">política de privacidad</button>.
+    </p>
+    <button id="accept-cookies" class="btn-solid btn-sm" type="button">Aceptar</button>
+  </div>
+</div>
+
+<!-- MODAL LEGAL -->
+<dialog id="legal-dialog" class="legal-dialog" aria-labelledby="legal-title">
+  <div class="legal-box">
+    <div class="legal-top">
+      <h2 id="legal-title">Información legal</h2>
+      <button id="close-legal" class="ctrl-btn" type="button" aria-label="Cerrar">×</button>
+    </div>
+    <div class="legal-tabs">
+      <button type="button" class="l-tab is-active" data-ltab="aviso">Aviso legal</button>
+      <button type="button" class="l-tab" data-ltab="privacidad">Privacidad</button>
+    </div>
+    <div id="panel-aviso" class="l-panel is-active">
+      <p><strong>Desarrollo y gestión web:</strong> digitalizacioneswebPD.</p>
+      <p><strong>Objeto del sitio:</strong> Página web informativa sobre las actividades, horarios, servicios y ubicación de <strong>Gimnasio Nuevo Milenium</strong> en Av. de Cervantes, 6, 8, 33402 Avilés (Asturias).</p>
+      <p><strong>Propiedad intelectual:</strong> El diseño y código fuente pertenecen a <strong>digitalizacioneswebPD</strong>. El nombre comercial, logotipo e imágenes corresponden a <strong>Gimnasio Nuevo Milenium</strong> o sus respectivos titulares.</p>
+      <p class="micro-note">Contacto web: <a href="mailto:digitalizacioneswebpd@gmail.com">digitalizacioneswebpd@gmail.com</a></p>
+    </div>
+    <div id="panel-privacidad" class="l-panel">
+      <p><strong>Protección de datos:</strong> De acuerdo con el RGPD (UE) 2016/679 y la LOPDGDD 3/2018, este sitio web no recoge datos personales mediante formularios ni elabora perfiles comerciales.</p>
+      <p><strong>Contacto directo:</strong> Si te comunicas por correo electrónico, teléfono o redes sociales con el centro, tus datos se emplearán exclusivamente para responder a tu consulta.</p>
+      <p><strong>Almacenamiento local:</strong> Se guarda únicamente la preferencia de tema (claro/oscuro) y la aceptación de este aviso informativo.</p>
+      <p class="micro-note">Ejercicio de derechos: <a href="mailto:digitalizacioneswebpd@gmail.com">digitalizacioneswebpd@gmail.com</a></p>
+    </div>
+  </div>
+</dialog>
+
+<!-- VISOR LIGHTBOX -->
+<dialog id="photo-viewer" class="photo-viewer" aria-label="Visor de imágenes">
+  <button class="pv-ctrl pv-close" type="button" aria-label="Cerrar">×</button>
+  <button class="pv-ctrl pv-prev" type="button" aria-label="Anterior">‹</button>
+  <div class="pv-stage">
+    <img id="pv-img" src="" alt="">
+  </div>
+  <button class="pv-ctrl pv-next" type="button" aria-label="Siguiente">›</button>
+</dialog>
+
+<script>
+  // 1. Tema claro / oscuro
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('theme-toggle');
+  const storedTheme = localStorage.getItem('nm-theme');
+  if (storedTheme) root.setAttribute('data-theme', storedTheme);
+
+  themeBtn.addEventListener('click', () => {
+    const isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.hasAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    const next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('nm-theme', next);
+  });
+
+  // 2. Menú móvil / tablet
+  const burgerBtn = document.getElementById('burger-btn');
+  const siteNav = document.getElementById('site-nav');
+
+  function closeNav() {
+    siteNav.classList.remove('is-open');
+    burgerBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  burgerBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const open = siteNav.classList.toggle('is-open');
+    burgerBtn.setAttribute('aria-expanded', String(open));
+  });
+
+  siteNav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeNav));
+  document.addEventListener('click', (e) => {
+    if (!siteNav.contains(e.target) && !burgerBtn.contains(e.target)) closeNav();
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 900) closeNav();
+  });
+
+  // 3. Acordeón de actividades
+  const accItems = document.querySelectorAll('.acc-item');
+  accItems.forEach(item => {
+    const trigger = item.querySelector('.acc-trigger');
+    trigger.addEventListener('click', () => {
+      const wasOpen = item.classList.contains('is-open');
+      accItems.forEach(i => {
+        i.classList.remove('is-open');
+        i.querySelector('.acc-trigger').setAttribute('aria-expanded', 'false');
+      });
+      if (!wasOpen) {
+        item.classList.add('is-open');
+        trigger.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  // 4. Resaltado del día actual en la tabla de horarios
+  const today = new Date().getDay();
+  const todayRow = document.querySelector(`.schedule-table tr[data-weekday="${today}"]`);
+  const statusBox = document.getElementById('today-status');
+  const dayNames = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
+  const dayScheduleText = {
+    0: 'Hoy domingo el centro permanece cerrado.',
+    1: 'Hoy lunes abrimos de 17:00 a 22:00 h.',
+    2: 'Hoy martes abrimos de 9:00 a 13:00 h y de 17:00 a 22:00 h.',
+    3: 'Hoy miércoles abrimos de 9:00 a 13:00 h y de 17:00 a 22:00 h.',
+    4: 'Hoy jueves abrimos de 9:00 a 13:00 h y de 17:00 a 22:00 h.',
+    5: 'Hoy viernes abrimos de 9:00 a 13:00 h y de 17:00 a 22:00 h.',
+    6: 'Hoy sábado el centro permanece cerrado.'
+  };
+
+  if (todayRow) todayRow.classList.add('is-today');
+  if (statusBox) {
+    statusBox.innerHTML = `<strong>${dayNames[today]}</strong><span>${dayScheduleText[today]}</span>`;
+  }
+
+  // 5. Galería desplegable
+  const moreBtn = document.getElementById('more-photos-btn');
+  const morePhotos = document.getElementById('more-photos');
+  moreBtn.addEventListener('click', () => {
+    const open = morePhotos.classList.toggle('is-open');
+    moreBtn.setAttribute('aria-expanded', String(open));
+    moreBtn.textContent = open ? 'Ocultar fotografías extra' : 'Mostrar más fotografías';
+  });
+
+  // 6. Ocultar imágenes rotas mientras los huecos están vacíos
+  document.querySelectorAll('img').forEach(img => {
+    img.addEventListener('error', () => {
+      img.style.display = 'none';
+    });
+  });
+
+  // 7. Lightbox visor de fotos
+  const viewer = document.getElementById('photo-viewer');
+  const pvImg = document.getElementById('pv-img');
+  const photoSlots = Array.from(document.querySelectorAll('[data-photo]'));
+  let activePhoto = 0;
+
+  function showPhoto(index) {
+    activePhoto = (index + photoSlots.length) % photoSlots.length;
+    const img = photoSlots[activePhoto].querySelector('img');
+    if (!img || img.style.display === 'none') return;
+    pvImg.src = img.src;
+    pvImg.alt = img.alt;
+    if (!viewer.open) viewer.showModal();
+  }
+
+  photoSlots.forEach((slot, idx) => {
+    slot.addEventListener('click', () => showPhoto(idx));
+  });
+
+  document.querySelector('.pv-close').addEventListener('click', () => viewer.close());
+  document.querySelector('.pv-prev').addEventListener('click', () => showPhoto(activePhoto - 1));
+  document.querySelector('.pv-next').addEventListener('click', () => showPhoto(activePhoto + 1));
+  viewer.addEventListener('click', (e) => { if (e.target === viewer) viewer.close(); });
+  document.addEventListener('keydown', (e) => {
+    if (!viewer.open) return;
+    if (e.key === 'Escape') viewer.close();
+    if (e.key === 'ArrowLeft') showPhoto(activePhoto - 1);
+    if (e.key === 'ArrowRight') showPhoto(activePhoto + 1);
+  });
+
+  // 8. Cookies y Modal Legal
+  const cookieBar = document.getElementById('cookie-bar');
+  const acceptCookies = document.getElementById('accept-cookies');
+  const legalDialog = document.getElementById('legal-dialog');
+  const closeLegal = document.getElementById('close-legal');
+  const lTabs = document.querySelectorAll('.l-tab');
+
+  if (!localStorage.getItem('nm-cookies-ok')) cookieBar.hidden = false;
+  acceptCookies.addEventListener('click', () => {
+    localStorage.setItem('nm-cookies-ok', '1');
+    cookieBar.hidden = true;
+  });
+
+  function switchLegal(tab) {
+    lTabs.forEach(t => t.classList.toggle('is-active', t.dataset.ltab === tab));
+    document.getElementById('panel-aviso').classList.toggle('is-active', tab === 'aviso');
+    document.getElementById('panel-privacidad').classList.toggle('is-active', tab === 'privacidad');
+  }
+
+  document.querySelectorAll('[data-legal]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      switchLegal(btn.dataset.legal || 'aviso');
+      if (!legalDialog.open) legalDialog.showModal();
+    });
+  });
+
+  lTabs.forEach(t => t.addEventListener('click', () => switchLegal(t.dataset.ltab)));
+  closeLegal.addEventListener('click', () => legalDialog.close());
+  legalDialog.addEventListener('click', (e) => { if (e.target === legalDialog) legalDialog.close(); });
+
+  // 9. Animación al hacer scroll
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('is-visible');
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+
+</body>
+</html>
