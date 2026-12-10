@@ -41,8 +41,11 @@
 </header>
 
 <main id="inicio">
-  <!-- HERO DIVIDIDO (TEXTO IZQUIERDA + MARCO GIF DERECHA) -->
+  <!-- HERO CON GIF DE FONDO -->
   <section class="hero-split">
+    <img class="hero-bg-gif" src="img/giphy.gif" alt="" aria-hidden="true">
+    <div class="hero-bg-overlay" aria-hidden="true"></div>
+
     <div class="container hero-grid">
       <div class="hero-text">
         <div class="location-pill">
@@ -55,7 +58,8 @@
         </p>
 
         <div class="hero-cta-group">
-          <a class="btn-solid" href="#horarios">Consultar horarios</a>
+          <a class="btn-solid" href="#ubicacion">Consultar tarifas</a>
+          <a class="btn-outline" href="#horarios">Horarios</a>
           <a class="btn-outline" href="tel:+34985512346">Llamar · 985 51 23 46</a>
         </div>
 
@@ -72,18 +76,6 @@
             <strong>Asesoría en sala</strong>
             <span>Entrenamiento seguro</span>
           </div>
-        </div>
-      </div>
-
-      <!-- HUECO PARA EL GIF PRINCIPAL -->
-      <div class="hero-media-card">
-        <div class="gif-placeholder">
-          <!-- Sustituye img/gimnasio.gif por tu GIF cuando lo tengas -->
-          <img src="img/gimnasio.gif" alt="Ambiente de entrenamiento en Gimnasio Nuevo Milenium">
-        </div>
-        <div class="media-caption">
-          <span>Avilés · Asturias</span>
-          <strong>Lunes a Viernes · Mañana y Tarde</strong>
         </div>
       </div>
     </div>
@@ -345,7 +337,7 @@
         <div class="contact-details">
           <span class="kicker">Dónde estamos</span>
           <h2>Ven a conocernos en Avilés</h2>
-          <p class="contact-intro">Estamos en pleno centro de Avilés. Puedes llamarnos, escribirnos por correo o pasarte por el gimnasio en nuestro horario de apertura para informarte sin compromiso.</p>
+          <p class="contact-intro">Estamos en pleno centro de Avilés. Puedes llamarnos, escribirnos por correo o pasarte por el gimnasio en nuestro horario de apertura para consultar tarifas o informarte sin compromiso.</p>
 
           <ul class="contact-list">
             <li>
@@ -525,8 +517,8 @@
     moreBtn.textContent = open ? 'Ocultar fotografías extra' : 'Mostrar más fotografías';
   });
 
-  // 6. Ocultar imágenes rotas mientras los huecos están vacíos
-  document.querySelectorAll('img').forEach(img => {
+  // 6. Ocultar solo las fotos de galería/fachada si aún no existen
+  document.querySelectorAll('.bento-slot img, .facade-slot img').forEach(img => {
     img.addEventListener('error', () => {
       img.style.display = 'none';
     });
